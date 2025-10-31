@@ -1,0 +1,15 @@
+fastapi
+pydantic
+pydantic[email]
+uvicorn
+sqlalchemy
+databases
+aiosqlite
+asyncpg
+alembic
+python-multipart
+jinja2
+httpx
+python-dotenv
+greenlet
+uuid
